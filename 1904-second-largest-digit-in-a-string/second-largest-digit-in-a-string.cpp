@@ -1,0 +1,24 @@
+class Solution {
+public:
+    int secondHighest(string s) {
+        set<int>ans;
+        for(int i=0;i<s.size();i++){
+            
+            if(isdigit(s[i])){
+            
+                ans.insert(s[i]-'0');
+            }
+        }
+        if(ans.size()>=2){
+            auto it=ans.rbegin();
+            it++;
+            return *it;
+
+        }
+        else{
+            return -1;
+        }
+        
+        
+    }
+};
